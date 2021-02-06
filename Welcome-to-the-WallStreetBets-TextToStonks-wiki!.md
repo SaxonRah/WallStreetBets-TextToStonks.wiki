@@ -2,20 +2,22 @@
 ## WallStreetBets-TextToStonks
 ### Repository Hierarchy - Plus Information
 ```
-.
-+-- belief_model
-|   +-- belief_model.py
-|   +-- sassy_ticker.py
-+-- data_based
-|   +-- wsb-tts-data-based.db
-|   +-- The sqlite3 database file.
-+-- nlp
-|   +-- spacy_gpu_nlp.py
-|   +-- spacy gpu nlp, a self test example. 
-+-- wsb
-|   +-- praw.ini
-|   +-- digital_eyeball.py
-|   +-- praw - Reddit API and nltk Sentiment Vader
-+-- readme_resource
-|   +-- wiki/readme picture shit dump
+📦python_source
+ ┣ 📂belief_model
+ ┃ ┣ 📜belief_model.py
+ ┃ ┣ 📜sassy_ticker.py
+ ┃ ┗ 📜__init__.py
+ ┣ 📂data_based
+ ┃ ┣ 📜creation_databased.py
+ ┃ ┣ 📜wsb-tts-data-based.db
+ ┃ ┗ 📜__init__.py
+ ┣ 📂nlp
+ ┃ ┣ 📂__pycache__
+ ┃ ┣ 📜spacy_gpu_nlp.py
+ ┃ ┗ 📜__init__.py
+ ┣ 📂wsb
+ ┃ ┣ 📜digital_eyeball.py
+ ┃ ┣ 📜praw.ini
+ ┃ ┗ 📜__init__.py
+ ┗ 📜__init__.py
 ```
