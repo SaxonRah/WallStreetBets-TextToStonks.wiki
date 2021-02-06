@@ -1,7 +1,8 @@
 # Welcome to the WallStreetBets-TextToStonks wiki!
-
-## Repository Hierarchy - Plus Information
-. WallStreetBets-TextToStonks
+## WallStreetBets-TextToStonks
+### Repository Hierarchy - Plus Information
+```
+.
 +-- belief_model
 |   +-- belief_model.py
 |   +-- sassy_ticker.py
@@ -17,3 +18,4 @@
 |   +-- praw - Reddit API and nltk Sentiment Vader
 +-- readme_resource
 |   +-- wiki/readme picture shit dump
+```
