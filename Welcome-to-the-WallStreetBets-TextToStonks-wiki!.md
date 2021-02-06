@@ -1,28 +1,19 @@
 # Welcome to the WallStreetBets-TextToStonks wiki!
 
 ## Repository Hierarchy - Plus Information
-
-### WallStreetBets-TextToStonks
-* |->belief_model
-* |---->belief_model.py
-* |---->sassy_ticker.py
-
-|->data_based
-|---->creation_databased.py
-|-------->simple sqlite3 backend.
-
-* wsb-tts-data-based.db
-* sqlite3 database file
-
-* nlp
-* spacy_gpu_nlp.py
-* spacy gpu nlp
-
-* readme_resource
-* wiki/readme picture shit dump
-
-* wsb
-* praw.ini
-* digital_eyeball.py
-* praw - Reddit API
-* nltk Sentiment Vader
+. WallStreetBets-TextToStonks
++-- belief_model
+|   +-- belief_model.py
+|   +-- sassy_ticker.py
++-- data_based
+|   +-- wsb-tts-data-based.db
+|   +-- The sqlite3 database file.
++-- nlp
+|   +-- spacy_gpu_nlp.py
+|   +-- spacy gpu nlp, a self test example. 
++-- wsb
+|   +-- praw.ini
+|   +-- digital_eyeball.py
+|   +-- praw - Reddit API and nltk Sentiment Vader
++-- readme_resource
+|   +-- wiki/readme picture shit dump
